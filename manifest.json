@@ -1,0 +1,64 @@
+{
+    "version":  "1.0",
+    "minecraft":  "1.21.1",
+    "loader":  "fabric",
+    "remove":  [
+                   "entity_model_features-3.3.9-1.21-fabric.jar"
+               ],
+    "mods":  [
+                 {
+                     "name":  "armor_model_api-fabric-1.1.01.21.1.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/armor_model_api-fabric-1.1.01.21.1.jar",
+                     "sha256":  "0939af304ff23018ce0f5088a83ebe3f2bdd37a428c64640890856fca14694cd",
+                     "required":  true
+                 },
+                 {
+                     "name":  "citresewn-1.2.2-1.21.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/citresewn-1.2.2-1.21.jar",
+                     "sha256":  "27f960a57597539cb8dfdd7a926268a123177322b14bea113415a56825c01776",
+                     "required":  true
+                 },
+                 {
+                     "name":  "entity_model_features-3.3.12-1.21-fabric.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/entity_model_features-3.3.12-1.21-fabric.jar",
+                     "sha256":  "d089852c2b554165568ac786047a45efdc0f1141c607eca03f9e7e7e66524022",
+                     "required":  true
+                 },
+                 {
+                     "name":  "entity_texture_features-7.2.7-1.21-fabric.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/entity_texture_features-7.2.7-1.21-fabric.jar",
+                     "sha256":  "c03bfc500223543f0b6759adb676fc48b1e7359b3f6ae0fe40ebe44b94278994",
+                     "required":  true
+                 },
+                 {
+                     "name":  "fabric-api-0.116.18-1.21.1.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/fabric-api-0.116.18-1.21.1.jar",
+                     "sha256":  "1cb46442dda6d3be9979a2619610eb1c1f6641cd7ed7cb3eec058589ce9eed46",
+                     "required":  true
+                 },
+                 {
+                     "name":  "iris-fabric-1.8.1+mc1.21.1.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/iris-fabric-1.8.1%2Bmc1.21.1.jar",
+                     "sha256":  "0ee4559f66da150b1a4a9dd98239248b487fd57c3381b1e69a5dba271d2c1345",
+                     "required":  true
+                 },
+                 {
+                     "name":  "lda-armor-bridge-1.0.0.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/lda-armor-bridge-1.0.0.jar",
+                     "sha256":  "efc80b050d35de5632c606db3c23088964c77079e929f87d24cce4deee46b158",
+                     "required":  true
+                 },
+                 {
+                     "name":  "sodium-fabric-0.6.1+mc1.21.1.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/sodium-fabric-0.6.1%2Bmc1.21.1.jar",
+                     "sha256":  "40a228e51b1c9ea34f489bf6d2c0314e482f19f98289a970a9cb6f02790d55ff",
+                     "required":  true
+                 },
+                 {
+                     "name":  "tl_skin_cape_fabric_1.20.2_1.21.1-1.38.jar",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/tl_skin_cape_fabric_1.20.2_1.21.1-1.38.jar",
+                     "sha256":  "8197b5e0b85d45cfcb98bffef34d070c6371efe28443c92a807cdc98d110f5f7",
+                     "required":  true
+                 }
+             ]
+}
