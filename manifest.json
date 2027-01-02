@@ -1,5 +1,5 @@
 {
-    "version":  "1.0",
+    "version":  "1.1",
     "minecraft":  "1.21.1",
     "loader":  "fabric",
     "remove":  [
@@ -44,8 +44,8 @@
                  },
                  {
                      "name":  "lda-armor-bridge-1.0.0.jar",
-                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.0/lda-armor-bridge-1.0.0.jar",
-                     "sha256":  "efc80b050d35de5632c606db3c23088964c77079e929f87d24cce4deee46b158",
+                     "url":  "https://github.com/nicastast/lda-mods/releases/download/v1.1/lda-armor-bridge-1.0.0.jar",
+                     "sha256":  "ddf50016b5b9e32c9cbd976ad6cbd9f29d90f1c15f511f4f1b5bbccbf9c81420",
                      "required":  true
                  },
                  {
